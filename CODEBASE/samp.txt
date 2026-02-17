@@ -1,0 +1,9 @@
+CREATE TABLE KJCS_SAMP_CREATE_TABLE_SCRIPT (
+    employee_id VARCHAR(50),
+    first_name VARCHAR(50),
+    last_name VARCHAR(50),
+    email VARCHAR(50),
+    hire_date VARCHAR(50),
+    salary VARCHAR(50),
+    department_id VARCHAR(50)
+);
